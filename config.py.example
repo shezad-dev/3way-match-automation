@@ -1,0 +1,13 @@
+python
+# config.py.example
+# Copy this to config.py and add your credentials
+
+# Gmail credentials
+GMAIL_USER = "your_email@gmail.com"
+GMAIL_PASSWORD = "your_app_password"
+ALERT_EMAIL = "manager@company.com"
+
+# HMRC API credentials
+HMRC_CLIENT_ID = "your_client_id_here"
+HMRC_CLIENT_SECRET = "your_client_secret_here"
+HMRC_REQUESTER_VRN = "your_company_vat_number"
