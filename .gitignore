@@ -1,0 +1,19 @@
+# Credentials
+config.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+*.csv
+*.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
